@@ -14,6 +14,9 @@ https://www.heroku.com/pricing
 
 4. AWS S3 Image Hosting
 
+5. Jetbrains IDES
+Provided free via https://www.jetbrains.com/support/community/?fromMenu#section=open-source
+
 
 |Id | Item        | Reason           | Cost  | Approved |
 | :-------------:| ------------- |:-------------:| -----:|-----:|
@@ -21,6 +24,7 @@ https://www.heroku.com/pricing
 |2 | JIRA | project management|   £97.62 | Pending |
 |3 | Heroku | hosting     |    £68.33| Pending |
 |4 | S3 | image hosting |    - | Pending |
+|5 | IDEs | development |  4 free | approved |
 
 
 
