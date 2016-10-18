@@ -17,14 +17,18 @@ https://www.heroku.com/pricing
 5. Jetbrains IDES
 Provided free via https://www.jetbrains.com/support/community/?fromMenu#section=open-source
 
+6. Email service
+Pending Sourcing
+
 
 |Id | Item        | Reason           | Cost  | Approved |
 | :-------------:| ------------- |:-------------:| -----:|-----:|
 |1 | Domains     | domain names | £22.99 | Pending |
 |2 | JIRA | project management|   £97.62 | Pending |
 |3 | Heroku | hosting     |    £68.33| Pending |
-|4 | S3 | image hosting |    - | Pending |
+|4 | S3 | image hosting |    - | Researching |
 |5 | IDEs | development |  4 free | approved |
+|5 | IDEs | development |  - | Researching |
 
 
 
