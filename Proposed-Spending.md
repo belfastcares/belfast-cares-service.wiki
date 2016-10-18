@@ -1,5 +1,7 @@
-### Remaining Budget : 000
+### Remaining Budget : 1000
 
+
+### Expenditure
 
 1. Purchasing the belfastcares.com and belfastcares.co.uk domains for 1 year
 
