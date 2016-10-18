@@ -28,7 +28,7 @@ Pending Sourcing
 |2 | JIRA | project management|   £97.62 | Pending |
 |3 | Heroku | hosting     |    £68.33| Pending |
 |4 | S3 | image hosting |    - | Researching |
-|5 | IDEs | development |  4 free | approved |
+|5 | IDEs | development |  4 free | Approved |
 |5 | Email Service| sending/receiving|  - | Researching |
 
 
