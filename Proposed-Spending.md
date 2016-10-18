@@ -3,9 +3,11 @@
 
 ### Expenditure
 
-1. Purchasing the belfastcares.com and belfastcares.co.uk domains for 1 year
+1. Purchasing the belfastcares.com and belfastcares.co.uk domains for 1 year 
+https://www.123-reg.co.uk/order/domain?X-CSRF-Token=1d97b13b1c714f1461f0ebf87ea02b02f09c5358&domain=belfastcares
 
-2. Purchasing a JIRA license 
+2. Purchasing a JIRA license/ hosted 
+https://www.atlassian.com/purchase/product/jira-software?addons=com.radiantminds.roadmaps-jira
 
 3. Purchasing Heroku hosting
 
@@ -14,10 +16,10 @@
 
 |Id | Item        | Reason           | Cost  | Approved |
 | :-------------:| ------------- |:-------------:| -----:|-----:|
-|1 | Domains     | domain names | £30 | Pending |
-|2 | JIRA | project management|   £50 | Pending |
-|3 | Heroku | hosting     |    £100 | Pending |
-|4 | S3 | image hosting |    £30 | Pending |
+|1 | Domains     | domain names | £22.99 | Pending |
+|2 | JIRA | project management|   £97.62 | Pending |
+|3 | Heroku | hosting     |    £68.33| Pending |
+|4 | S3 | image hosting |    - | Pending |
 
 
 
