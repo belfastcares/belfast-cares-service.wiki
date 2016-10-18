@@ -22,7 +22,6 @@ Pending Sourcing
 
 
 
-
 |Id | Item        | Reason           | Cost  | Approved |
 | :-------------:| ------------- |:-------------:| -----:|-----:|
 |1 | Domains     | domain names | £22.99 | Pending |
