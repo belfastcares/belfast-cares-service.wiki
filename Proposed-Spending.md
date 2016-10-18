@@ -1,7 +1,7 @@
 ### Remaining Budget : £1000
 
 
-### Expenditure
+### Expenditure (based on 1 year of usage)
 
 1. Purchasing the belfastcares.com and belfastcares.co.uk domains for 1 year 
 https://www.123-reg.co.uk/order/domain?X-CSRF-Token=1d97b13b1c714f1461f0ebf87ea02b02f09c5358&domain=belfastcares
