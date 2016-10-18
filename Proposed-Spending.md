@@ -10,6 +10,7 @@ https://www.123-reg.co.uk/order/domain?X-CSRF-Token=1d97b13b1c714f1461f0ebf87ea0
 https://www.atlassian.com/purchase/product/jira-software?addons=com.radiantminds.roadmaps-jira
 
 3. Purchasing Heroku hosting
+https://www.heroku.com/pricing
 
 4. AWS S3 Image Hosting
 
