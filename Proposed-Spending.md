@@ -5,6 +5,14 @@
 3. Purchasing Heroku premium hosting
 
 
+| Item        | Reason           | Cost  | Approved |
+| ------------- |:-------------:| -----:|-----:|
+| domain names     | hosting the site | $30 | Pending |
+| jira      | better project management|   $50 | Pending |
+| hosting | for the site      |    $100 | Pending |
+
+
+
 
 
 
