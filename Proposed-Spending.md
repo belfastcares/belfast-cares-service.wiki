@@ -20,6 +20,9 @@ Provided free via https://www.jetbrains.com/support/community/?fromMenu#section=
 6. Email service
 Pending Sourcing
 
+7. Mobile App Theme
+https://market.ionic.io/themes
+
 
 
 |Id | Item        | Reason           | Cost  | Approved |
@@ -29,7 +32,11 @@ Pending Sourcing
 |3 | Heroku | hosting     |    £68.33| Pending |
 |4 | S3 | image hosting |    - | Researching |
 |5 | IDEs | development |  4 free | Approved |
-|5 | Email Service| sending/receiving|  - | Researching |
+|6 | Email Service| sending/receiving|  - | Researching |
+|7 | App Theme | Mobile UI|  £30 | Pending |
+
+### Total : £218.94
+
 
 
 
