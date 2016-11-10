@@ -23,6 +23,10 @@ Pending Sourcing
 7. Mobile App Theme
 https://market.ionic.io/themes
 
+8. Certified Developer - Associate £24
+
+9. AWS Security Master Class Bundle - £39
+
 
 
 |Id | Item        | Reason           | Cost  | Approved |
@@ -34,8 +38,10 @@ https://market.ionic.io/themes
 |5 | IDEs | development |  4 free | Approved |
 |6 | Email Service| sending/receiving|  - | Researching |
 |7 | App Theme | Mobile UI|  £30 | Pending |
+|8 | Training | AWS Certified Developer |  £24 | Pending |
+|9 | Training | AWS Security Master Class|  £39 | Pending |
 
-### Total : £218.94
+### Total : £261.94
 
 
 
